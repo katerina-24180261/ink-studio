@@ -1,0 +1,5 @@
+.vscode/
+bin/
+*.class
+.env
+config.properties
